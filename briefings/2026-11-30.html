@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e9e6df">
+<meta name="description" content="CNews décolle — NBS, édition du lundi 30 novembre 2026.">
+<title>CNews décolle — NBS®</title>
+<script>
+(function(){try{var saved=localStorage.getItem('nbs-theme');var theme=saved||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=theme;}catch(e){document.documentElement.dataset.theme='light';}})();
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+:root{color-scheme:light;--bg:#e9e6df;--paper:#f5f3ee;--ink:#20221f;--muted:#73756e;--line:#d5d1c8;--red:#a44c37;--green:#536c5d;--acid:#d7dc9b;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',-apple-system,sans-serif;--mono:'DM Mono',monospace}
+:root[data-theme=dark]{color-scheme:dark;--bg:#171916;--paper:#20231f;--ink:#eeeae1;--muted:#a4a69c;--line:#3a3e37;--red:#d17b62;--green:#8ba18e;--acid:#d7dc9b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--red)}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:1px solid var(--red);outline-offset:4px}
+::selection{background:#ded8c9;color:#20221f}
+.topline{height:34px;padding:0 4.2vw;background:var(--ink);color:#e9e6df;display:flex;align-items:center;justify-content:space-between;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.topline span:last-child{color:#b8b7ad}
+.nav{height:76px;padding:0 4.2vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--paper);position:relative;z-index:5}
+.brand{font:500 17px var(--mono);letter-spacing:-.08em}.brand i{font-style:normal;color:var(--red)}
+.navright{display:flex;align-items:center;gap:26px}
+.navlinks{display:flex;gap:28px;align-items:center;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.navlinks a{color:var(--muted);transition:color .2s}.navlinks a:hover{color:var(--red)}
+.theme-toggle{border:1px solid var(--line);background:transparent;color:var(--ink);padding:9px 12px;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;border-radius:2px;white-space:nowrap}
+.theme-toggle:hover{border-color:var(--red);color:var(--red)}
+.hero{min-height:590px;background:var(--paper);display:grid;grid-template-columns:1.06fr .94fr;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-copy{padding:clamp(54px,8vw,112px) 4.2vw 58px;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between}
+.eyebrow{display:flex;align-items:center;gap:12px;font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--red)}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--red)}
+h1{font:400 clamp(58px,8.1vw,112px)/.94 var(--serif);letter-spacing:-.065em;margin:50px 0 26px;max-width:740px}
+h1 em{font-weight:400;color:var(--red)}
+.dek{max-width:470px;font:15px/1.75 var(--sans);color:var(--muted);margin:0}
+.hero-bottom{display:flex;align-items:end;justify-content:space-between;margin-top:50px;gap:20px}
+.meta{display:flex;gap:18px;flex-wrap:wrap;font:9px var(--mono);letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.scroll-cue{font:9px var(--mono);letter-spacing:.1em;color:var(--red);white-space:nowrap}
+.hero-art{position:relative;min-height:590px;background:#d8d8c8;overflow:hidden;isolation:isolate}
+:root[data-theme=dark] .hero-art{background:#30372f;filter:saturate(.8) brightness(.88)}
+.art-grain{position:absolute;inset:0;opacity:.18;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");mix-blend-mode:multiply;z-index:4;pointer-events:none}
+.orbit{position:absolute;width:min(66vw,680px);aspect-ratio:1;border:1px solid rgba(32,34,31,.35);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;animation:orbit 65s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(32,34,31,.24);border-radius:50%;inset:10% -7%;transform:rotate(34deg)}
+.orbit:after{inset:23% -14%;transform:rotate(-38deg)}
+.disc{position:absolute;width:54%;aspect-ratio:1;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 33% 28%,#f2e9cf 0 3%,#d1a78a 14%,#a44c37 42%,#612d29 70%,#252522 100%);box-shadow:inset -35px -40px 70px #24231f66,30px 45px 80px #27251f33;z-index:2;animation:float 7s ease-in-out infinite}
+.disc:before{content:"";position:absolute;inset:15%;border:1px solid #f4dfc488;border-radius:50%;transform:rotate(28deg) scaleX(.68)}
+.disc:after{content:"";position:absolute;inset:29% -12%;border:1px solid #f4dfc477;border-radius:50%;transform:rotate(-42deg)}
+.art-label{position:absolute;z-index:3;font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:#252822}
+.art-label.one{top:11%;left:10%}.art-label.two{bottom:11%;right:9%;text-align:right}
+.art-index{position:absolute;right:9%;top:10%;font:clamp(58px,10vw,130px)/1 var(--serif);color:#252822;opacity:.78;letter-spacing:-.08em}
+.cross{position:absolute;width:22px;height:22px;left:16%;bottom:18%;z-index:3}
+.cross:before,.cross:after{content:"";position:absolute;background:#a44c37}
+.cross:before{height:1px;width:22px;top:10px}.cross:after{width:1px;height:22px;left:10px}
+.ticker{background:var(--red);color:#f5f0e8;overflow:hidden;white-space:nowrap;padding:12px 0;font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.ticker span{display:inline-block;padding-left:25px;animation:tickerTravel 28s linear infinite}
+@keyframes tickerTravel{from{transform:translateX(0)}to{transform:translateX(-45%)}}
+@keyframes orbit{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -13px}}
+.section-intro{padding:78px 4.2vw 34px;display:grid;grid-template-columns:1fr 2fr;gap:35px;align-items:start;scroll-margin-top:18px}
+.section-label{font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--red);padding-top:10px}
+.section-intro h2{font:400 clamp(32px,4.8vw,64px)/1.02 var(--serif);letter-spacing:-.045em;margin:0;max-width:780px}
+.section-intro p{font:13px/1.7 var(--sans);color:var(--muted);max-width:600px;margin:18px 0 0}
+.brief{padding:28px 4.2vw 54px;display:grid;grid-template-columns:1fr 2fr;gap:35px;border-bottom:1px solid var(--line)}
+.brief h2{font:400 30px var(--serif);margin:0;letter-spacing:-.035em}
+.brief-copy{font:14px/1.85 var(--sans);max-width:760px}
+.brief-copy p{margin:0 0 12px}
+.takeaways{padding:50px 4.2vw 72px;background:var(--paper);display:grid;grid-template-columns:1fr 2fr;gap:35px;border-bottom:1px solid var(--line)}
+.takeaways h2{font:400 30px var(--serif);margin:0}
+.takeaways ol{margin:0;padding-left:20px;max-width:760px}
+.takeaways li{font:13px/1.8 var(--sans);padding:0 0 12px 8px}
+.articles{padding:22px 4.2vw 84px;max-width:1500px;margin:auto}
+.articles-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding:0 0 18px;margin:0 0 10px}
+.articles-head h2{font:400 36px var(--serif);letter-spacing:-.04em;margin:0}
+.articles-head span{font:9px var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.article{border-bottom:1px solid var(--line);background:transparent}
+.article summary{list-style:none;display:grid;grid-template-columns:52px 100px 1fr 38px;align-items:center;gap:16px;padding:23px 12px;cursor:pointer}
+.article summary::-webkit-details-marker{display:none}
+.article-no{font:18px var(--serif);color:var(--red)}
+.article-kind{font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.article-title{font:400 clamp(20px,2.4vw,29px)/1.2 var(--serif);letter-spacing:-.025em}
+.plus{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--red);font:18px var(--sans);transition:transform .25s,background .25s,color .25s}
+.article[open] summary .plus{transform:rotate(45deg);background:var(--red);color:#fff;border-color:var(--red)}
+.article-body{padding:4px 8% 30px 178px;animation:fadeUp .3s ease both}
+.article-body ul{margin:0;padding-left:19px}
+.article-body li{font:14px/1.85 var(--sans);padding:0 0 14px 4px}
+.article-body p{font:14px/1.85 var(--sans);margin:0}
+.article-body a,.pepites a{color:var(--red);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--red),transparent 45%);text-underline-offset:3px}
+.article-body a:hover,.pepites a:hover{text-decoration-thickness:2px}
+.pepites{padding:62px 4.2vw 78px;background:var(--paper);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;gap:35px}
+.pepites h2{font:400 32px var(--serif);margin:0}
+.pepite-list{display:grid;gap:13px}
+.pepite-list p{font:13px/1.8 var(--sans);margin:0}
+.source{padding:26px 4.2vw;display:flex;justify-content:space-between;align-items:center;gap:18px;border-top:1px solid var(--line);font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.source a{color:var(--red)}
+.footer{background:var(--ink);color:#e9e6df;padding:30px 4.2vw;display:flex;justify-content:space-between;align-items:center;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.footer span:last-child{color:#aaa99f}
+.progress{position:fixed;left:0;top:0;height:2px;width:0;background:var(--red);z-index:20}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:760px){
+.topline{padding:0 18px;font-size:8px}.nav{height:62px;padding:0 20px}.navlinks{display:none}.navright{gap:12px}.theme-toggle{padding:8px 9px;font-size:8px}
+.hero{display:flex;flex-direction:column;min-height:0}.hero-copy{padding:43px 22px 30px;min-height:390px}
+h1{font-size:clamp(55px,15vw,76px);margin:46px 0 22px;max-width:560px}.dek{font-size:14px}
+.hero-bottom{margin-top:36px;align-items:start;flex-direction:column}.meta{gap:9px 14px;font-size:8px}.scroll-cue{display:none}
+.hero-art{min-height:340px}.orbit{width:88vw}.disc{width:55%}.art-index{font-size:76px}.art-label{font-size:8px}
+.ticker{font-size:8px}.section-intro{padding:58px 22px 26px;display:block}.section-label{margin-bottom:22px}.section-intro h2{font-size:42px}.section-intro p{font-size:13px;margin-top:14px}
+.brief,.takeaways,.pepites{padding:36px 22px;display:block}.brief h2,.takeaways h2,.pepites h2{margin-bottom:18px}.brief-copy{font-size:13px}
+.articles{padding:16px 14px 58px}.articles-head{padding:0 8px 14px}.articles-head h2{font-size:30px}.articles-head span{font-size:8px}
+.article summary{grid-template-columns:36px 1fr 32px;gap:8px;padding:19px 7px}.article-kind{grid-column:2;grid-row:1;font-size:8px}.article-title{grid-column:2;grid-row:2;font-size:23px}.article-no{grid-column:1;grid-row:1/3}.plus{grid-column:3;grid-row:1/3;width:29px;height:29px}
+.article-body{padding:2px 12px 24px 51px}.article-body li{font-size:13px;line-height:1.8}
+.source{padding:22px;display:block;line-height:2}.source a{display:inline-block}
+.footer{padding:22px;display:block;line-height:2}.footer span{display:block}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="topline"><span>Une veille indépendante, chaque matin</span><span>Paris · 30.11.2026</span></div>
+<header class="nav">
+<a class="brand" href="../" aria-label="NBS — Accueil">NBS<i>®</i></a>
+<div class="navright">
+<nav class="navlinks" aria-label="Navigation principale"><a href="#edition">L’édition</a><a href="#articles">Les articles</a><a href="#pepites">Liens pépites</a></nav>
+<button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Mode sombre</button>
+</div>
+</header>
+<main id="edition">
+<section class="hero">
+<div class="hero-copy">
+<div>
+<div class="eyebrow">Lundi 30 novembre 2026 &nbsp; / &nbsp; Édition 09</div>
+<h1>CNews<br><em>décolle</em></h1>
+</div>
+<div class="hero-bottom"><div class="meta"><span>5 min de lecture</span><span>8 articles</span><span>Business</span><span>Tech & culture</span></div><a class="scroll-cue" href="#articles">DÉFILER POUR EXPLORER ↓</a></div>
+</div>
+<div class="hero-art" role="img" aria-label="Composition abstraite NBS, orbites et disque sculptural">
+<div class="art-index">09</div><div class="art-label one">NBS Intelligence<br>Fieldnotes / 2026</div><div class="orbit"></div><div class="disc"></div><div class="cross"></div><div class="art-label two">Business · Culture<br>Technology & signals</div><div class="art-grain"></div>
+</div>
+</section>
+<div class="ticker"><span>CNEWS DÉCOLLE &nbsp; ✳ &nbsp; CNEWS DÉCOLLE &nbsp; ✳ &nbsp; CNEWS DÉCOLLE &nbsp; ✳ &nbsp;</span></div>
+<section class="brief">
+<div class="section-label">00 / En bref</div>
+<div class="brief-copy"><p>L’édition explore plusieurs formes de confiance fragilisée : les assistants IA peuvent être attirés par de fausses offres, tandis que des dirigeants redoutent les tentatives de collecte de secrets via des relations personnelles. Elle relie aussi la chute d’une cryptomonnaie associée à la famille Trump, le ralentissement des newsletters et le retour de CNews en tête des audiences. Trois brèves complètent le tableau avec la situation économique française, les revenus mobiles de Claude et les contraintes financières des aidants ruraux.</p></div>
+</section>
+<section class="takeaways">
+<div class="section-label">02 / À retenir</div>
+<div><h2>À retenir</h2><ol>
+<li>Les assistants IA ne garantissent pas encore des choix d’achat fiables ; la vérification de l’identité des vendeurs et des avis pourrait devenir un argument commercial.</li>
+<li>La peur de l’espionnage par séduction fait émerger des offres de rencontres filtrées et des alternatives virtuelles.</li>
+<li>Les difficultés des newsletters et le retour de CNews illustrent deux évolutions différentes de la distribution et de l’attention médiatiques.</li>
+<li>Les trois signaux secondaires portent sur la récession française, la progression des revenus mobiles de Claude et le coût supporté par les aidants ruraux.</li>
+</ol></div>
+</section>
+<section class="section-intro" id="articles"><div class="section-label">01 / Les articles du jour</div><div><h2>CNews décolle</h2><p>8 articles · Lundi 30 novembre 2026</p></div></section>
+<section class="articles">
+<div class="articles-head"><h2>Les articles de l’édition</h2><span>01 — 08 / Recopie</span></div>
+<details class="article"><summary><span class="article-no">01</span><span class="article-kind">Article</span><span class="article-title">Les IA se font arnaquer</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Aie : Vous pensiez confier vos achats à quelqu’un de plus rationnel ?</strong> Sur 6156 séances de shopping simulées, <a href="https://nohacks.co/research/christmas" target="_blank" rel="noopener">l’IA a choisi une fausse offre 37% du temps</a>.</li><li>Et ce qui est bizarre, c’est qu’à 315 reprises, une IA a jugé une offre suspecte… et l’a quand même choisi dans 137 cas. La consigne “meilleur rapport qualité-prix” faisait grimper ce taux à 53%</li><li>Donc attendez-vous à 2 choses :</li><li><strong>1) Les escrocs vont apprendre à séduire vos assistants.</strong> Une note parfaite, un prix imbattable, la bonne position…</li><li><strong>2) Ça pourrait créer un gros business autour de la crédibilité des sites.</strong> Si les assistants deviennent plus méfiants, les marchands devront leur donner des raisons vérifiables de les recommander : identité du vendeur, avis d’acheteurs authentifiés, historique des livraisons… <strong>Je vois bien des prestataires vendre cette preuve aux boutiques.</strong></li></ul></div></details>
+<details class="article"><summary><span class="article-no">02</span><span class="article-kind">Article</span><span class="article-title">La parano amoureuse coûte 500 000$</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Suite à l’affaire Jensen… La parano s’étend aux CEOs</strong> : Open AI, Anthropic et Google ont officiellement alerté leurs salariés <a href="https://www.wsj.com/tech/ai/ai-companies-play-cat-and-mouse-with-secret-stealing-spies-160eec6b" target="_blank" rel="noopener">contre les “honeypots”</a> : des personnes qui les séduisent pour leur soutirer des secrets industriels.</li><li><strong>Du coup, le dating sécurisé explose</strong> : +160% de recherche pour “secure dating” sur Google Trend en 5 ans.</li><li><strong>Et ça devient un vrai business :</strong> Des CEO paient <a href="https://finance.yahoo.com/small-business/articles/ceos-paying-500-000-discreet-170000524.html" target="_blank" rel="noopener">jusqu’à 4000$</a> pour enquêter sur leurs relations. L’agence Linx Dating prend carrément les devants en présélectionnant des partenaires “safe” (avec enquêtes sur leurs antécédents et NDA). Prix du match : de 75 000$ à plus de 500 000$.</li><li><strong>Ça va même encore plus loin : pourquoi risquer l’humain quand on peut dater une IA ?</strong> Joi AI vient de lancer ses “Executive Girlfriends”, <a href="https://www.wired.com/story/regular-tech-bros-are-worried-about-honeypots/" target="_blank" rel="noopener">des petites amies virtuelles “zéro espionnage”</a>.</li><li><strong>Notre pari chez NBS c’est que TOUT le monde va vouloir enquêter sur son date</strong>… car 61% des célibataires en ont marre de se faire avoir sur les apps. Certaines se mettent donc à exiger pièce d'identité, fiche de paie ou profil LinkedIn pour garantir le sérieux des futurs coups de cœur.</li></ul></div></details>
+<details class="article"><summary><span class="article-no">03</span><span class="article-kind">Article</span><span class="article-title">La crypto des Trump s’effondre</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>La moitié de sa valeur envolée en une nuit.</strong> Le WLFI, la cryptomonnaie de World Liberty Financial, un projet soutenu par la famille Trump, est passé de 0,039 $ à 0,018 $. Depuis son arrivée sur le marché en septembre 2025, il a perdu plus de 90 %.</li><li><strong>Pourquoi cette nouvelle chute ? World Liberty pointe Binance.</strong> La plateforme aurait automatiquement mis fin aux paris de certains clients sur cette crypto.</li><li><strong>À noter, que la famille Trump, elle, est bien à l’abris :</strong> En juin ses profits dans la crypto auraient atteint <a href="https://archive.ph/bCJGA" target="_blank" rel="noopener">au moins 2,3 Md$ depuis le retour de Trump au pouvoir</a>. World Liberty représentait plus de 1,6 Md$, dont plus de 1,4 Md$ provenant des ventes de jetons et environ 230 M$ d’autres activités.</li><li><strong>Les démocrates vont avoir de quoi creuser… et ils ont commencé.</strong> Un <a href="https://oversightdemocrats.house.gov/imo/media/doc/12026cryptoreport.pdf" target="_blank" rel="noopener">rapport parlementaire démocrate</a> vise déjà les revenus crypto et les conflits d’intérêts des Trump.</li><li><strong>Quel gâchis politique.</strong> Il avait la présidence, une audience mondiale et la confiance de ses partisans…</li></ul></div></details>
+<details class="article"><summary><span class="article-no">04</span><span class="article-kind">Article</span><span class="article-title">Les newsletters ralentissent</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Ça fait 20 ans que l’email est censé mourir…</strong> eh bien l’IA fait poser un sacré doute sur l’écosystème :</li><li><strong>1)</strong> Beehiiv, qui permet de créer et monétiser une newsletter, a raté son objectif de revenus au troisième trimestre, avec des <a href="https://archive.is/20261128201021/https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a#selection-547.0-1449.77" target="_blank" rel="noopener">inscriptions en baisse de près de 22%</a>.</li><li><strong>2)</strong> Chez Substack, qui revendique plus de 5 millions d’abonnements payants, la croissance des revenus ralentit également.</li><li><strong>3) Les IA lisent les emails… mais ne redirigent que très rarement les utilisateurs vers le contenu</strong> (en 30 jours, les IA ont consulté les contenus Beehiiv des centaines de millions de fois, mais n’y ont envoyé des lecteurs que 58 000 fois).</li><li><strong>Notre avis : Adieu les newsletters sans âmes. Et vive les newsletters avec une opinion forte, de la data propriétaire et des avis tranchés.</strong> Les newsletters que nous ouvrons pour le nom de l’envoyeur et non pour le titre de l’email vont prospérer (jamais je n’arrêterai de consommer certains auteurs que j’attends de lire impatiemment chaque semaine). Alors chers amis, <strong>plus que jamais vous devez mettre une âme dans vos contenus et oser mettre de l’idée.</strong></li></ul></div></details>
+<details class="article"><summary><span class="article-no">05</span><span class="article-kind">Article</span><span class="article-title">CNews reprend l’avantage sur BFMTV</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Une pétition pour fermer le média ? Même pas peur :</strong> CNews vient de retrouver la tête des audiences. Au 25 novembre, la chaîne a capté 3,4 % de part d’audience, devant BFMTV à 2,9 %, LCI à 2,7 % et Franceinfo à 1,2%.</li><li><strong>En octobre, c’était pourtant kiff-kiff : seulement 0,002 point les séparait.</strong> Ce qui les a aidé : une actualité davantage centrée sur la politique française, favorable au positionnement de CNews, et des fragilités chez BFMTV.</li><li><strong>Mais en fait, combien ça gagne CNews ?</strong> 51M€ de chiffre d’affaires en 2024 (+14 % sur un an)… contre 76,2M€ pour BFMTV et 43,1M€ pour LCI.</li><li><strong>Je suis très bullish sur les média qui font de l’opinion :</strong> tout ce qui permet de défendre des avis forts, de se contredire, de s’écharper en live…bref les trucs très humains, c’est encore largement anti-fragile face à l’IA.</li></ul></div></details>
+<details class="article signal"><summary><span class="article-no">06</span><span class="article-kind">Signal</span><span class="article-title">La France entre en récession</span><span class="plus">+</span></summary><div class="article-body"><p>🇫🇷 <strong>La France entre en récession.</strong> Le <a href="https://www.lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html" target="_blank" rel="noopener">PIB a reculé de 0,2 % au troisième trimestre</a>, après un léger repli au deuxième. Vendredi, S&amp;P a également placé la dette française sous perspective négative. Les taux à dix ans sont passés d’environ 3,2 % à 4,7 % en neuf mois : l’État emprunte plus cher alors que la faiblesse de l’activité complique le redressement des comptes.</p></div></details>
+<details class="article signal"><summary><span class="article-no">07</span><span class="article-kind">Signal</span><span class="article-title">Claude dépasse les 100 M$ mensuels sur mobile et se rapproche de ChatGPT</span><span class="plus">+</span></summary><div class="article-body"><p>🤖 <strong>Claude dépasse les 100 M$ mensuels sur mobile et se rapproche de ChatGPT.</strong> L’application d’Anthropic aurait encaissé <a href="https://techupscale.com/claude-crosses-104m-in-monthly-mobile-revenue/" target="_blank" rel="noopener">104 M$ en octobre, contre 8 M$ en janvier</a>, après commissions Apple et Google, d’après Appfigures. ChatGPT rapporte encore environ trois fois plus, mais l’écart était de 28 fois en janvier. Sur octobre, les revenus de Claude progressent de 22 %, contre 15 % pour ChatGPT.</p></div></details>
+<details class="article signal"><summary><span class="article-no">08</span><span class="article-kind">Signal</span><span class="article-title">Aider un proche oblige aussi à se priver</span><span class="plus">+</span></summary><div class="article-body"><p>👪 <strong>Aider un proche oblige aussi à se priver.</strong> Parmi les aidants vivant à la campagne, <a href="https://www.credoc.fr/publications/aidant-en-milieu-rural-un-risque-plus-eleve-disolement-et-depuisement" target="_blank" rel="noopener">67 % réduisent leurs propres dépenses et 31 % rognent sur l’alimentation</a>. Leur aide absorbe en moyenne 8,1 % de leurs revenus, déplacements compris.</p></div></details>
+</section>
+<section class="pepites" id="pepites">
+<div class="section-label">03 / Liens pépites</div>
+<div><h2>Liens pépites du jour</h2><div class="pepite-list">
+<p>🎤 Masterclass de Limova : <a href="https://youtu.be/113kag9Ybh0?si=AyHya3o92L3MxPnR" target="_blank" rel="noopener">Comment passer de 0 à 10M€</a> ?</p>
+<p>🫠 Le blackfriday a fait exploser <a href="https://x.com/ernietedeschi/status/2126761033972727947?a=AYGyi36GJ5Q0UBtwSAg&amp;s=20" target="_blank" rel="noopener">l’usage des agents IA</a>.</p>
+<p>😁 Et si on créait le <a href="https://x.com/luc_allain_/status/2120154941746536720?a=-MqZPokQ6URRZrsE5IU&amp;s=20" target="_blank" rel="noopener">Fitness Park du cerveau</a> ?</p>
+<p>😲 La province qui gouverne la Chine (<a href="https://legrandcontinent.eu/fr/2026/11/29/la-province-qui-gouverne-la-chine/" target="_blank" rel="noopener">très intéressant</a>).</p>
+</div></div>
+</section>
+<div class="source"><span>Édition source · Luc Allain, The Next Big Sh*t</span><a href="https://www.the-nbs.fr/p/les-faux-films-cartonnent-1" target="_blank" rel="noopener">CNews décolle ↗</a></div>
+</main>
+<footer class="footer"><span>NBS® — Lecture du matin</span><span>Une lecture claire du monde qui change.</span><span>30 / 11 / 2026</span></footer>
+<script>
+const root=document.documentElement;
+const toggle=document.getElementById('themeToggle');
+function applyTheme(theme){root.dataset.theme=theme;const dark=theme==='dark';toggle.textContent=dark?'Mode clair':'Mode sombre';toggle.setAttribute('aria-pressed',String(dark));document.querySelector('meta[name="theme-color"]').content=dark?'#171916':'#e9e6df'}
+applyTheme(root.dataset.theme||'light');
+toggle.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';applyTheme(next);try{localStorage.setItem('nbs-theme',next)}catch(e){}});
+const progress=document.getElementById('progress');
+function updateProgress(){const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%'}
+window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+</script>
+</body>
+</html>
