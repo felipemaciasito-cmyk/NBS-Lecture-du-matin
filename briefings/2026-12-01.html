@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e9e6df">
+<meta name="description" content="L’Allemagne se fait racheter — NBS, édition du mardi 1er décembre 2026.">
+<title>L'Allemagne se fait racheter — NBS®</title>
+<script>
+(function(){try{var saved=localStorage.getItem('nbs-theme');var theme=saved||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=theme;}catch(e){document.documentElement.dataset.theme='light';}})();
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+:root{color-scheme:light;--bg:#e9e6df;--paper:#f5f3ee;--ink:#20221f;--muted:#73756e;--line:#d5d1c8;--red:#a44c37;--green:#536c5d;--acid:#d7dc9b;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',-apple-system,sans-serif;--mono:'DM Mono',monospace}
+:root[data-theme=dark]{color-scheme:dark;--bg:#171916;--paper:#20231f;--ink:#eeeae1;--muted:#a4a69c;--line:#3a3e37;--red:#d17b62;--green:#8ba18e;--acid:#d7dc9b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--red)}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:1px solid var(--red);outline-offset:4px}
+::selection{background:#ded8c9;color:#20221f}
+.topline{height:34px;padding:0 4.2vw;background:var(--ink);color:#e9e6df;display:flex;align-items:center;justify-content:space-between;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.topline span:last-child{color:#b8b7ad}
+.nav{height:76px;padding:0 4.2vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--paper);position:relative;z-index:5}
+.brand{font:500 17px var(--mono);letter-spacing:-.08em}.brand i{font-style:normal;color:var(--red)}
+.navright{display:flex;align-items:center;gap:26px}
+.navlinks{display:flex;gap:28px;align-items:center;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.navlinks a{color:var(--muted);transition:color .2s}.navlinks a:hover{color:var(--red)}
+.theme-toggle{border:1px solid var(--line);background:transparent;color:var(--ink);padding:9px 12px;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;border-radius:2px;white-space:nowrap}
+.theme-toggle:hover{border-color:var(--red);color:var(--red)}
+.hero{min-height:590px;background:var(--paper);display:grid;grid-template-columns:1.06fr .94fr;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-copy{padding:clamp(54px,8vw,112px) 4.2vw 58px;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between}
+.eyebrow{display:flex;align-items:center;gap:12px;font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--red)}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--red)}
+h1{font:400 clamp(58px,8.1vw,112px)/.94 var(--serif);letter-spacing:-.065em;margin:50px 0 26px;max-width:740px}
+h1 em{font-weight:400;color:var(--red)}
+.dek{max-width:470px;font:15px/1.75 var(--sans);color:var(--muted);margin:0}
+.hero-bottom{display:flex;align-items:end;justify-content:space-between;margin-top:50px;gap:20px}
+.meta{display:flex;gap:18px;flex-wrap:wrap;font:9px var(--mono);letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.scroll-cue{font:9px var(--mono);letter-spacing:.1em;color:var(--red);white-space:nowrap}
+.hero-art{position:relative;min-height:590px;background:#d8d8c8;overflow:hidden;isolation:isolate}
+:root[data-theme=dark] .hero-art{background:#30372f;filter:saturate(.8) brightness(.88)}
+.art-grain{position:absolute;inset:0;opacity:.18;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");mix-blend-mode:multiply;z-index:4;pointer-events:none}
+.orbit{position:absolute;width:min(66vw,680px);aspect-ratio:1;border:1px solid rgba(32,34,31,.35);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;animation:orbit 65s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(32,34,31,.24);border-radius:50%;inset:10% -7%;transform:rotate(34deg)}
+.orbit:after{inset:23% -14%;transform:rotate(-38deg)}
+.disc{position:absolute;width:54%;aspect-ratio:1;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 33% 28%,#f2e9cf 0 3%,#d1a78a 14%,#a44c37 42%,#612d29 70%,#252522 100%);box-shadow:inset -35px -40px 70px #24231f66,30px 45px 80px #27251f33;z-index:2;animation:float 7s ease-in-out infinite}
+.disc:before{content:"";position:absolute;inset:15%;border:1px solid #f4dfc488;border-radius:50%;transform:rotate(28deg) scaleX(.68)}
+.disc:after{content:"";position:absolute;inset:29% -12%;border:1px solid #f4dfc477;border-radius:50%;transform:rotate(-42deg)}
+.art-label{position:absolute;z-index:3;font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:#252822}
+.art-label.one{top:11%;left:10%}.art-label.two{bottom:11%;right:9%;text-align:right}
+.art-index{position:absolute;right:9%;top:10%;font:clamp(58px,10vw,130px)/1 var(--serif);color:#252822;opacity:.78;letter-spacing:-.08em}
+.cross{position:absolute;width:22px;height:22px;left:16%;bottom:18%;z-index:3}
+.cross:before,.cross:after{content:"";position:absolute;background:#a44c37}
+.cross:before{height:1px;width:22px;top:10px}.cross:after{width:1px;height:22px;left:10px}
+.ticker{background:var(--red);color:#f5f0e8;overflow:hidden;white-space:nowrap;padding:12px 0;font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.ticker span{display:inline-block;padding-left:25px;animation:tickerTravel 28s linear infinite}
+@keyframes tickerTravel{from{transform:translateX(0)}to{transform:translateX(-45%)}}
+@keyframes orbit{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -13px}}
+.section-intro{padding:78px 4.2vw 34px;display:grid;grid-template-columns:1fr 2fr;gap:35px;align-items:start;scroll-margin-top:18px}
+.section-label{font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--red);padding-top:10px}
+.section-intro h2{font:400 clamp(32px,4.8vw,64px)/1.02 var(--serif);letter-spacing:-.045em;margin:0;max-width:780px}
+.section-intro p{font:13px/1.7 var(--sans);color:var(--muted);max-width:600px;margin:18px 0 0}
+.brief{padding:28px 4.2vw 54px;display:grid;grid-template-columns:1fr 2fr;gap:35px;border-bottom:1px solid var(--line)}
+.brief h2{font:400 30px var(--serif);margin:0;letter-spacing:-.035em}
+.brief-copy{font:14px/1.85 var(--sans);max-width:760px}
+.brief-copy p{margin:0 0 12px}
+.takeaways{padding:50px 4.2vw 72px;background:var(--paper);display:grid;grid-template-columns:1fr 2fr;gap:35px;border-bottom:1px solid var(--line)}
+.takeaways h2{font:400 30px var(--serif);margin:0}
+.takeaways ol{margin:0;padding-left:20px;max-width:760px}
+.takeaways li{font:13px/1.8 var(--sans);padding:0 0 12px 8px}
+.articles{padding:22px 4.2vw 84px;max-width:1500px;margin:auto}
+.articles-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding:0 0 18px;margin:0 0 10px}
+.articles-head h2{font:400 36px var(--serif);letter-spacing:-.04em;margin:0}
+.articles-head span{font:9px var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.article{border-bottom:1px solid var(--line);background:transparent}
+.article summary{list-style:none;display:grid;grid-template-columns:52px 100px 1fr 38px;align-items:center;gap:16px;padding:23px 12px;cursor:pointer}
+.article summary::-webkit-details-marker{display:none}
+.article-no{font:18px var(--serif);color:var(--red)}
+.article-kind{font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.article-title{font:400 clamp(20px,2.4vw,29px)/1.2 var(--serif);letter-spacing:-.025em}
+.plus{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--red);font:18px var(--sans);transition:transform .25s,background .25s,color .25s}
+.article[open] summary .plus{transform:rotate(45deg);background:var(--red);color:#fff;border-color:var(--red)}
+.article-body{padding:4px 8% 30px 178px;animation:fadeUp .3s ease both}
+.article-body ul{margin:0;padding-left:19px}
+.article-body li{font:14px/1.85 var(--sans);padding:0 0 14px 4px}
+.article-body p{font:14px/1.85 var(--sans);margin:0}
+.article-body a,.pepites a{color:var(--red);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--red),transparent 45%);text-underline-offset:3px}
+.article-body a:hover,.pepites a:hover{text-decoration-thickness:2px}
+.pepites{padding:62px 4.2vw 78px;background:var(--paper);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;gap:35px}
+.pepites h2{font:400 32px var(--serif);margin:0}
+.pepite-list{display:grid;gap:13px}
+.pepite-list p{font:13px/1.8 var(--sans);margin:0}
+.source{padding:26px 4.2vw;display:flex;justify-content:space-between;align-items:center;gap:18px;border-top:1px solid var(--line);font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.source a{color:var(--red)}
+.footer{background:var(--ink);color:#e9e6df;padding:30px 4.2vw;display:flex;justify-content:space-between;align-items:center;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.footer span:last-child{color:#aaa99f}
+.progress{position:fixed;left:0;top:0;height:2px;width:0;background:var(--red);z-index:20}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:760px){
+.topline{padding:0 18px;font-size:8px}.nav{height:62px;padding:0 20px}.navlinks{display:none}.navright{gap:12px}.theme-toggle{padding:8px 9px;font-size:8px}
+.hero{display:flex;flex-direction:column;min-height:0}.hero-copy{padding:43px 22px 30px;min-height:390px}
+h1{font-size:clamp(55px,15vw,76px);margin:46px 0 22px;max-width:560px}.dek{font-size:14px}
+.hero-bottom{margin-top:36px;align-items:start;flex-direction:column}.meta{gap:9px 14px;font-size:8px}.scroll-cue{display:none}
+.hero-art{min-height:340px}.orbit{width:88vw}.disc{width:55%}.art-index{font-size:76px}.art-label{font-size:8px}
+.ticker{font-size:8px}.section-intro{padding:58px 22px 26px;display:block}.section-label{margin-bottom:22px}.section-intro h2{font-size:42px}.section-intro p{font-size:13px;margin-top:14px}
+.brief,.takeaways,.pepites{padding:36px 22px;display:block}.brief h2,.takeaways h2,.pepites h2{margin-bottom:18px}.brief-copy{font-size:13px}
+.articles{padding:16px 14px 58px}.articles-head{padding:0 8px 14px}.articles-head h2{font-size:30px}.articles-head span{font-size:8px}
+.article summary{grid-template-columns:36px 1fr 32px;gap:8px;padding:19px 7px}.article-kind{grid-column:2;grid-row:1;font-size:8px}.article-title{grid-column:2;grid-row:2;font-size:23px}.article-no{grid-column:1;grid-row:1/3}.plus{grid-column:3;grid-row:1/3;width:29px;height:29px}
+.article-body{padding:2px 12px 24px 51px}.article-body li{font-size:13px;line-height:1.8}
+.source{padding:22px;display:block;line-height:2}.source a{display:inline-block}
+.footer{padding:22px;display:block;line-height:2}.footer span{display:block}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="topline"><span>Une veille indépendante, chaque matin</span><span>Paris · 01.12.2026</span></div>
+<header class="nav">
+<a class="brand" href="../" aria-label="NBS — Accueil">NBS<i>®</i></a>
+<div class="navright">
+<nav class="navlinks" aria-label="Navigation principale"><a href="#edition">L’édition</a><a href="#articles">Les articles</a><a href="#pepites">Liens pépites</a></nav>
+<button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Mode sombre</button>
+</div>
+</header>
+<main id="edition">
+<section class="hero">
+<div class="hero-copy">
+<div>
+<div class="eyebrow">Mardi 1er décembre 2026 &nbsp; / &nbsp; Édition 10</div>
+<h1>L'Allemagne<br><em>se fait racheter</em></h1>
+</div>
+<div class="hero-bottom"><div class="meta"><span>6 min de lecture</span><span>8 articles</span><span>Business</span><span>Tech & culture</span></div><a class="scroll-cue" href="#articles">DÉFILER POUR EXPLORER ↓</a></div>
+</div>
+<div class="hero-art" role="img" aria-label="Composition abstraite NBS, orbites et disque sculptural">
+<div class="art-index">10</div><div class="art-label one">NBS Intelligence<br>Fieldnotes / 2026</div><div class="orbit"></div><div class="disc"></div><div class="cross"></div><div class="art-label two">Business · Culture<br>Technology & signals</div><div class="art-grain"></div>
+</div>
+</section>
+<div class="ticker"><span>L’ALLEMAGNE SE FAIT RACHETER &nbsp; ✳ &nbsp; L’ALLEMAGNE SE FAIT RACHETER &nbsp; ✳ &nbsp; L’ALLEMAGNE SE FAIT RACHETER &nbsp; ✳ &nbsp;</span></div>
+<section class="brief">
+<div class="section-label">00 / En bref</div>
+<div class="brief-copy"><p>Les chapitres du jour suivent plusieurs déplacements de valeur : le sport est présenté comme un actif d’investissement, les jeunes transforment leurs loisirs en « quêtes secondaires », et l’IA ouvre de nouvelles pistes pour les séries. Toyota transpose ses capacités industrielles vers l’espace, tandis que des groupes étrangers accélèrent leurs acquisitions en Allemagne. Trois brèves prolongent le tableau avec l’investissement culturel des grandes fortunes, les ventes du Black Friday et les tensions autour des exportations de technologies de semi-conducteurs.</p></div>
+</section>
+<section class="takeaways">
+<div class="section-label">02 / À retenir</div>
+<div><h2>À retenir</h2><ol>
+<li>Le sport est présenté comme un actif porté par la fidélité des supporters, la diversité de ses revenus et la rareté des franchises.</li>
+<li>Les « side quests » traduisent une recherche d’expériences hors écran, tout en faisant émerger de nouvelles offres commerciales.</li>
+<li>Toyota mise sur le transfert de son savoir-faire industriel vers le spatial ; les acquisitions étrangères en Allemagne illustrent l’attrait des actifs industriels.</li>
+<li>Les brèves mettent en avant l’investissement culturel des grandes fortunes, la progression du commerce en ligne et la défense européenne de la filière des semi-conducteurs.</li>
+</ol></div>
+</section>
+<section class="section-intro" id="articles"><div class="section-label">01 / Les articles du jour</div><div><h2>L'Allemagne se fait racheter</h2><p>8 articles · Mardi 1er décembre 2026</p></div></section>
+<section class="articles">
+<div class="articles-head"><h2>Les articles de l’édition</h2><span>01 — 08 / Recopie</span></div>
+<details class="article"><summary><span class="article-no">01</span><span class="article-kind">Article</span><span class="article-title">Le sport explose le S&P 500</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Vous saviez qu’il était possible d’investir dans le sport via des ETF ?</strong></li><li><strong>Ça existe, et ça cartonne… En 2026, l’ETF <a href="https://global.morningstar.com/en-ca/investments/etfs/0P0001Y4T5/quote" target="_blank" rel="noopener">Gabelli Opportunities in Live and Sports</a> affiche +8%,</strong> contre +4% pour le S&P 500 (les 500 plus grandes entreprises américaines).</li><li><strong>Et l’écart se creuse</strong> depuis le 28 octobre, début de la chute des valeurs tech, le fonds sportif gagne 4% quand le S&P 500 perd 6%.</li><li><strong>Pourquoi <a href="https://www.businessinsider.com/sports-investments-beat-the-sp500-wells-fargo-2026-11" target="_blank" rel="noopener">ça cartonne</a>) ?</strong><ul><li>1) Les fans de sports sont fidèles, quelle que soit la situation économique</li><li>2) les revenus sont réguliers et diversifiés (droits TV, billetterie, concessions, merchandising…)</li><li>et 3) il existe une “rareté structurelle”, car le nombre d’équipes sportives est limité, donc celles qui existent conservent leur valeur (depuis 1998, les franchises NBA ont pris +3000% contre +669% pour le S&P 500).</li></ul></li><li><strong>Et si c'était l'actif “anti-fragile” idéal face à l'IA ?</strong> La tech y mise des milliards, la construction bâtit ses data centers et l’énergie compte sur leur consommation… Même sans acheter Nvidia, on peut donc être exposé au même pari. <strong>Le sport semble moins dépendant de sa réussite :</strong> les supporters ne vont pas arrêter de suivre leur équipe parce que les investissements dans l’IA déçoivent.</li></ul></div></details>
+<details class="article"><summary><span class="article-no">02</span><span class="article-kind">Article</span><span class="article-title">L’obsession “side quest”</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>La gen Z se lance des “side quests” (“quêtes secondaires”)</strong>, aka des activités spontanées à faire en bonus du métro/boulot/dodo quotidien. <a href="https://www.dazeddigital.com/life-culture/article/71405/1/when-did-everything-become-a-side-quest-tiktok-trend-gen-z-hobbies" target="_blank" rel="noopener">Ça peut être tout et n’importe quoi</a> : s’inscrire à la poterie, courir un marathon, finir un puzzle de 3000 pièces…</li><li><strong>La tendance explose</strong> : +110% de recherche sur Google en cinq ans et 330k contenus publiés avec le <a href="https://www.tiktok.com/tag/sidequest" target="_blank" rel="noopener">#sidequest</a> sur TikTok.</li><li><strong>Pourquoi ?</strong> Sans doute pour couper des écrans et se reconnecter : <a href="https://www.eventbrite.com/blog/press/newsroom/eventbrites-inaugural-social-study-report-reveals-the-reset-to-real/" target="_blank" rel="noopener">74% des gen Z</a> trouvent les expériences de la vie réelle plus importantes que les expériences numériques (même si bon, quitte à faire une side quest, autant la poster en vlog sur TikTok ensuite…).</li><li><strong>Forcément, ça crée des opportunités business</strong> : l’app <a href="https://apps.apple.com/us/app/sidequest-tiny-adventures/id6781441096" target="<em>blank" rel="noopener">SideQuest</a> propose des défis “sidequest” pour 9,99$ par mois. Et <a href="https://www.instagram.com/abrc.london/" target="</em>blank" rel="noopener">l’Anti-Brainrot Club</a> organise des book clubs et soirées discussion à partir de 20$.</li><li><strong>Et le marché a du potentiel</strong> car :<ul><li>1) <strong>Les “quêtes principales” ne séduisent plus les jeunes</strong> : <a href="https://www.deloitte.com/global/en/issues/work/world-mental-health-day.html" target="<em>blank" rel="noopener">47%</a> sont en épuisement pro, <a href="https://www.deloitte.com/global/en/issues/work/world-mental-health-day.html" target="</em>blank" rel="noopener">55%</a> ont repoussé un projet de vie (logement, enfant…) par manque de moyens.</li><li>2) <strong>Ils évoluent dans une telle incertitude pro et perso</strong> qu’ils cherchent du sens où ils peuvent : <a href="https://www.deloitte.com/global/en/issues/work/world-mental-health-day.html" target="<em>blank" rel="noopener">34% de la gen Z</a> se déclare angoissée et <a href="https://news.gallup.com/poll/711836/gen-zers-missing-sense-meaning-purpose-life.aspx" target="</em>blank" rel="noopener">45%</a> manque de sens ou de but dans leur vie.</li></ul></li></ul></div></details>
+<details class="article"><summary><span class="article-no">03</span><span class="article-kind">Article</span><span class="article-title">Voici le futur des séries</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Imaginez une chaîne TV où la star de chaque film, c'est vous !</strong></li><li><strong>C'est le projet <a href="https://www.lemondeinformatique.fr/applications-developpement/google-imagine-une-chaine-tv-generee-par-ia-ou-le-telespectateur-devient-acteur" target="<em>blank" rel="noopener">“My Channel”</a> de Google :</strong> Thriller, comédie romantique ou science-fiction, vous êtes le héros, juste à partir de votre photo de profil et de <a href="https://www.tweaktown.com/news/114878/google-wants-to-make-ai-tv-shows-starring-you-and-stitch-targeted-ads-into-every-episode/index.html" target="</em>blank" rel="noopener">votre voix clonée</a>.</li><li><strong>Personnellement, je n'y crois pas une seconde.</strong> Une série vue par vous seul, impossible d'en parler à la machine à café. Et puis, qui veut se voir en permanence à l’écran ? Allez hop, direction le <a href="https://killedbygoogle.com/" target="_blank" rel="noopener">cimetière de Google</a>.</li><li><strong>Par contre, un pari intéressant serait plutôt celui de construire des histoires avec l’IA dans des univers déjà connus</strong> : Un Harry Potter 9, un nouveau super-héros Marvel… C'est aussi le principe de Showrunner, le <a href="https://www.geekwire.com/2025/amazon-invests-in-fable-the-netflix-of-ai-where-users-can-create-tv-shows-with-prompts/" target="_blank" rel="noopener">Netflix de l'IA</a> soutenu par Amazon, dont les South Park par IA dépassent 80 millions de vues.</li><li><strong>Ça marche déjà côté littérature et ça rapporte gros :</strong> Regardez Wattpad, la plateforme star de la fan-fiction, ces histoires écrites par des particuliers dans un univers déjà culte. Elle revendique 90 millions d'utilisateurs par mois et a été <a href="https://www.frenchweb.fr/le-premier-moteur-de-recherche-coreen-rachete-wattpad-pour-600-millions-de-dollars/413327" target="<em>blank" rel="noopener">rachetée 600 M$</a>. </em>After,<em> née sur Wattpad, a donné 5 films qui ont rapporté <a href="https://www.sherwood.news/culture/fandom-is-big-business-and-wattpad-is-poised-to-cash-in/" target="</em>blank" rel="noopener">168 M$</a>.</li></ul></div></details>
+<details class="article"><summary><span class="article-no">04</span><span class="article-kind">Article</span><span class="article-title">Toyota mise sur l’espace</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Improbable mais vrai :</strong> Toyota a déjà investi 240 M$ dans 11 startups spatiales. Parmi elles : Stoke Space, qui développe des fusées réutilisables, Apex, qui fabrique des plateformes de satellites, et Xona, qui prépare une alternative au GPS.</li><li><strong>Mais quel rapport avec les voitures ?</strong> Les chaînes de production ! Fabriquer un satellite qui fonctionne, c’est une chose… en produire des centaines, rapidement… ça demande des compétences que Toyota possède.</li><li><strong>C’est une leçon intéressante pour tous les entrepreneurs :</strong> prendre une compétence que votre boite possède déjà et l’exporter dans d’autres secteurs. Toyota Racing Development <a href="https://www.linkedin.com/posts/apex-spacecraft<em>why-is-a-satellite-like-a-race-car-fortunes-activity-7483581333139509249-OjFm" target="</em>blank" rel="noopener">fabrique déjà des pièces de précision pour Apex</a>.</li><li><strong>Plus fort encore, ça lui permettra aussi de récupérer des technologies pour ses voitures</strong> (systèmes de positionnement plus précis, navigation et conduite autonome...).</li><li><strong>Autre hypothèse :</strong> Changer sa narrative boursière et se positionner comme une boite futuriste… pour copier Tesla. Pour rappel : fin novembre, Toyota se paie environ <a href="https://www.financecharts.com/stocks/TM/value/pe-ratio" target="<em>blank" rel="noopener">11x ses bénéfices attendus</a>, contre près de <a href="https://www.financecharts.com/stocks/TSLA/value/pe-ratio" target="</em>blank" rel="noopener">159x pour Tesla</a>. <strong>Les boites automobiles ne font donc plus vraiment rêver… et chercheraient sans doute à se positionner différemment.</strong></li></ul></div></details>
+<details class="article"><summary><span class="article-no">05</span><span class="article-kind">Article</span><span class="article-title">Les étrangers rachètent l’Allemagne</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Intéressant :</strong> Entre juillet 2025 et juin 2026, les acquisitions par des groupes et fonds étrangers ont atteint près de <a href="https://kpmg.com/de/en/media/press-releases/2026/11/m-a-market-german-companies-highly-sought-after-by-foreign-buyers.html" target="<em>blank" rel="noopener"><strong>129 Md$, soit +134 % sur un an</strong></a>. </em>À noter que le nombre d’opérations n’a augmenté que de <strong>3,2%</strong> (ce sont surtout les montants qui explosent)._</li><li><strong>Et on parle de gros morceaux industriels :</strong> Carlyle rachète l’activité de revêtements de BASF dans une opération de 8,8 Md$, Bain Capital prend une participation majoritaire dans Everllence, le fabricant de moteurs et turbines de Volkswagen, pour <a href="https://www.thedailyupside.com/finance/ma/us-firms-2027-resolutions-probably-wont-include-cutting-back-on-ma/" target="_blank" rel="noopener">8,4 Md$</a>…</li><li><strong>Qui achètent ?</strong> Les Américains réalisent environ une acquisition étrangère sur cinq, mais 10 des 18 opérations dépassant le Milliard de dollars.</li><li><strong>Pourquoi ils rachètent ces boites allemandes ? Il faut que vous compreniez que ça leur permet de :</strong></li><li><strong>1) Acheter moins cher ce qui coûterait davantage chez eux.</strong> Les entreprises européennes se négocient généralement à des <a href="https://www.thedailyupside.com/finance/ma/us-firms-2027-resolutions-probably-wont-include-cutting-back-on-ma/" target="_blank" rel="noopener">multiples de rentabilité inférieurs aux américains</a>.</li><li><strong>2) Racheter des années de savoir-faire plutôt que tout reconstruire.</strong> Avec un fabricant de moteurs ou de revêtements industriels, on récupère des ingénieurs, des technologies et des clients déjà équipés.</li><li><strong>3) Acheter avant que la situation s’améliore</strong> (dans la perspective d’une relance budgétaire allemande…)</li></ul></div></details>
+<details class="article signal"><summary><span class="article-no">06</span><span class="article-kind">Signal</span><span class="article-title">Les Pinault aident les milliardaires à s’offrir la culture</span><span class="plus">+</span></summary><div class="article-body"><p>🎬 <strong>Les Pinault aident les milliardaires à s’offrir la culture.</strong> Leur holding Artémis contrôle depuis 2023 CAA, l’agence qui représente des acteurs, réalisateurs et sportifs. Elle lance désormais un <a href="https://alpha-maven.com/story/private-equity/kin-in-the-game-how-the-rise-of-family-office-investors-is-reshaping-media-entertainment-and-sports-variety" target="_blank" rel="noopener">service pour accompagner les grandes fortunes</a> dans leurs investissements dans le cinéma, les médias et le sport.</p></div></details>
+<details class="article signal"><summary><span class="article-no">07</span><span class="article-kind">Signal</span><span class="article-title">Le Black Friday bat encore des records</span><span class="plus">+</span></summary><div class="article-body"><p>🛍️ <strong>Le Black Friday bat encore des records.</strong> Aux États-Unis, les ventes en ligne atteignent 13,1 Md$ (+11 % sur un an) d’après Adobe, qui prévoit 15,1 Md$ pour le Cyber Monday (+6,2 %). Magasins et Internet réunis, les dépenses progressent de 5,8 %, hors carburants et automobiles. <a href="https://www.boursorama.com/bourse/actualites-amp/usa-record-des-ventes-en-ligne-lors-du-black-friday-a-13-1-mds-41a2e6fed2d17c1de9db33a82db1ee4c" target="_blank" rel="noopener">À l’échelle mondiale, Salesforce estime les ventes en ligne à 82,7 Md$</a>.</p></div></details>
+<details class="article signal"><summary><span class="article-no">08</span><span class="article-kind">Signal</span><span class="article-title">Au secours l’Europe ! Les Pays-Bas veulent protéger ASML des restrictions américaines</span><span class="plus">+</span></summary><div class="article-body"><p>🇳🇱 <strong>Au secours l’Europe ! Les Pays-Bas veulent protéger ASML des restrictions américaines.</strong> Le gouvernement <a href="https://www.agefi.fr/news/entreprises/les-pays-bas-contestent-les-nouvelles-restrictions-americaines-visant-asml" target="<em>blank" rel="noopener">cherche le soutien de l’UE pour s’opposer au projet de loi américain</a> <a href="https://www.agefi.fr/news/entreprises/les-pays-bas-contestent-les-nouvelles-restrictions-americaines-visant-asml" target="</em>blank" rel="noopener"><em>MATCH Act</em></a>. Celui-ci pourrait contraindre les Pays-Bas et d’autres pays à limiter davantage leurs exportations vers la Chine d’équipements servant à fabriquer des puces avancées. En première ligne : ASML, le groupe néerlandais qui fournit des machines indispensables à leur production.</p></div></details>
+</section>
+<section class="pepites" id="pepites">
+<div class="section-label">03 / Liens pépites</div>
+<div><h2>Liens pépites du jour</h2><div class="pepite-list">
+<p>🎤 Masterclass de Limova : <a href="https://youtu.be/113kag9Ybh0?si=AyHya3o92L3MxPnR" target="_blank" rel="noopener">Comment passer de 0 à 10M€</a> ?</p>
+<p>😁 Graphique avec l’explosion du nombre de <a href="https://x.com/0xmaxou/status/2127142987377328301?a=thq3VLNB6GNZZd754pA&amp;s=20" target="_blank" rel="noopener">résolutions de problèmes mathématiques</a>.</p>
+<p>📊 Les boites tech <a href="https://x.com/JamesonCamp/status/2127219431898333590?a=xlF5XNnZg5SQLxWj7Bo&amp;s=20" target="_blank" rel="noopener">qui font tourner le + de publicités Meta</a>.</p>
+<p>📊 Et du coup : les infopreneurs qui <a href="https://x.com/adrianocostaxyz/status/2127397577087734176?a=ellzthNSMjYOJG03ojQ&amp;s=20" target="_blank" rel="noopener">font tourner le + de pubs Meta</a>.</p>
+<p>🏆 Après avoir distingué les jeunes entrepreneurs à suivre, Forbes publie le <a href="https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/" target="_blank" rel="noopener">“Hall of Shame” de ses anciens lauréats</a>.</p>
+</div></div>
+</section>
+<div class="source"><span>Édition source · Luc Allain, The Next Big Sh*t</span><a href="https://www.the-nbs.fr/p/cnews-decolle-1" target="_blank" rel="noopener">L’Allemagne se fait racheter ↗</a></div>
+</main>
+<footer class="footer"><span>NBS® — Lecture du matin</span><span>Une lecture claire du monde qui change.</span><span>01 / 12 / 2026</span></footer>
+<script>
+const root=document.documentElement;
+const toggle=document.getElementById('themeToggle');
+function applyTheme(theme){root.dataset.theme=theme;const dark=theme==='dark';toggle.textContent=dark?'Mode clair':'Mode sombre';toggle.setAttribute('aria-pressed',String(dark));document.querySelector('meta[name="theme-color"]').content=dark?'#171916':'#e9e6df'}
+applyTheme(root.dataset.theme||'light');
+toggle.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';applyTheme(next);try{localStorage.setItem('nbs-theme',next)}catch(e){}});
+const progress=document.getElementById('progress');
+function updateProgress(){const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%'}
+window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+</script>
+</body>
+</html>
