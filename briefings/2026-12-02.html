@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e9e6df">
+<meta name="description" content="La GenZ est sexiste — NBS, édition du mercredi 2 décembre 2026.">
+<title>La GenZ est sexiste — NBS®</title>
+<script>
+(function(){try{var saved=localStorage.getItem('nbs-theme');var theme=saved||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=theme;}catch(e){document.documentElement.dataset.theme='light';}})();
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+:root{color-scheme:light;--bg:#e9e6df;--paper:#f5f3ee;--ink:#20221f;--muted:#73756e;--line:#d5d1c8;--red:#a44c37;--green:#536c5d;--acid:#d7dc9b;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',-apple-system,sans-serif;--mono:'DM Mono',monospace}
+:root[data-theme=dark]{color-scheme:dark;--bg:#171916;--paper:#20231f;--ink:#eeeae1;--muted:#a4a69c;--line:#3a3e37;--red:#d17b62;--green:#8ba18e;--acid:#d7dc9b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--red)}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:1px solid var(--red);outline-offset:4px}
+::selection{background:#ded8c9;color:#20221f}
+.topline{height:34px;padding:0 4.2vw;background:var(--ink);color:#e9e6df;display:flex;align-items:center;justify-content:space-between;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.topline span:last-child{color:#b8b7ad}
+.nav{height:76px;padding:0 4.2vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--paper);position:relative;z-index:5}
+.brand{font:500 17px var(--mono);letter-spacing:-.08em}.brand i{font-style:normal;color:var(--red)}
+.navright{display:flex;align-items:center;gap:26px}
+.navlinks{display:flex;gap:28px;align-items:center;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.navlinks a{color:var(--muted);transition:color .2s}.navlinks a:hover{color:var(--red)}
+.theme-toggle{border:1px solid var(--line);background:transparent;color:var(--ink);padding:9px 12px;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;border-radius:2px;white-space:nowrap}
+.theme-toggle:hover{border-color:var(--red);color:var(--red)}
+.hero{min-height:590px;background:var(--paper);display:grid;grid-template-columns:1.06fr .94fr;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-copy{padding:clamp(54px,8vw,112px) 4.2vw 58px;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between}
+.eyebrow{display:flex;align-items:center;gap:12px;font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--red)}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--red)}
+h1{font:400 clamp(58px,8.1vw,112px)/.94 var(--serif);letter-spacing:-.065em;margin:50px 0 26px;max-width:740px}
+h1 em{font-weight:400;color:var(--red)}
+.dek{max-width:470px;font:15px/1.75 var(--sans);color:var(--muted);margin:0}
+.hero-bottom{display:flex;align-items:end;justify-content:space-between;margin-top:50px;gap:20px}
+.meta{display:flex;gap:18px;flex-wrap:wrap;font:9px var(--mono);letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.scroll-cue{font:9px var(--mono);letter-spacing:.1em;color:var(--red);white-space:nowrap}
+.hero-art{position:relative;min-height:590px;background:#d8d8c8;overflow:hidden;isolation:isolate}
+:root[data-theme=dark] .hero-art{background:#30372f;filter:saturate(.8) brightness(.88)}
+.art-grain{position:absolute;inset:0;opacity:.18;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");mix-blend-mode:multiply;z-index:4;pointer-events:none}
+.orbit{position:absolute;width:min(66vw,680px);aspect-ratio:1;border:1px solid rgba(32,34,31,.35);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;animation:orbit 65s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(32,34,31,.24);border-radius:50%;inset:10% -7%;transform:rotate(34deg)}
+.orbit:after{inset:23% -14%;transform:rotate(-38deg)}
+.disc{position:absolute;width:54%;aspect-ratio:1;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 33% 28%,#f2e9cf 0 3%,#d1a78a 14%,#a44c37 42%,#612d29 70%,#252522 100%);box-shadow:inset -35px -40px 70px #24231f66,30px 45px 80px #27251f33;z-index:2;animation:float 7s ease-in-out infinite}
+.disc:before{content:"";position:absolute;inset:15%;border:1px solid #f4dfc488;border-radius:50%;transform:rotate(28deg) scaleX(.68)}
+.disc:after{content:"";position:absolute;inset:29% -12%;border:1px solid #f4dfc477;border-radius:50%;transform:rotate(-42deg)}
+.art-label{position:absolute;z-index:3;font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:#252822}
+.art-label.one{top:11%;left:10%}.art-label.two{bottom:11%;right:9%;text-align:right}
+.art-index{position:absolute;right:9%;top:10%;font:clamp(58px,10vw,130px)/1 var(--serif);color:#252822;opacity:.78;letter-spacing:-.08em}
+.cross{position:absolute;width:22px;height:22px;left:16%;bottom:18%;z-index:3}
+.cross:before,.cross:after{content:"";position:absolute;background:#a44c37}
+.cross:before{height:1px;width:22px;top:10px}.cross:after{width:1px;height:22px;left:10px}
+.ticker{background:var(--red);color:#f5f0e8;overflow:hidden;white-space:nowrap;padding:12px 0;font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.ticker span{display:inline-block;padding-left:25px;animation:tickerTravel 28s linear infinite}
+@keyframes tickerTravel{from{transform:translateX(0)}to{transform:translateX(-45%)}}
+@keyframes orbit{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -13px}}
+.section-intro{padding:78px 4.2vw 34px;display:grid;grid-template-columns:1fr 2fr;gap:35px;align-items:start;scroll-margin-top:18px}
+.section-label{font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--red);padding-top:10px}
+.section-intro h2{font:400 clamp(32px,4.8vw,64px)/1.02 var(--serif);letter-spacing:-.045em;margin:0;max-width:780px}
+.section-intro p{font:13px/1.7 var(--sans);color:var(--muted);max-width:600px;margin:18px 0 0}
+.brief{padding:28px 4.2vw 54px;display:grid;grid-template-columns:1fr 2fr;gap:35px;border-bottom:1px solid var(--line)}
+.brief h2{font:400 30px var(--serif);margin:0;letter-spacing:-.035em}
+.brief-copy{font:14px/1.85 var(--sans);max-width:760px}
+.brief-copy p{margin:0 0 12px}
+.takeaways{padding:50px 4.2vw 72px;background:var(--paper);display:grid;grid-template-columns:1fr 2fr;gap:35px;border-bottom:1px solid var(--line)}
+.takeaways h2{font:400 30px var(--serif);margin:0}
+.takeaways ol{margin:0;padding-left:20px;max-width:760px}
+.takeaways li{font:13px/1.8 var(--sans);padding:0 0 12px 8px}
+.articles{padding:22px 4.2vw 84px;max-width:1500px;margin:auto}
+.articles-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding:0 0 18px;margin:0 0 10px}
+.articles-head h2{font:400 36px var(--serif);letter-spacing:-.04em;margin:0}
+.articles-head span{font:9px var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.article{border-bottom:1px solid var(--line);background:transparent}
+.article summary{list-style:none;display:grid;grid-template-columns:52px 100px 1fr 38px;align-items:center;gap:16px;padding:23px 12px;cursor:pointer}
+.article summary::-webkit-details-marker{display:none}
+.article-no{font:18px var(--serif);color:var(--red)}
+.article-kind{font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.article-title{font:400 clamp(20px,2.4vw,29px)/1.2 var(--serif);letter-spacing:-.025em}
+.plus{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--red);font:18px var(--sans);transition:transform .25s,background .25s,color .25s}
+.article[open] summary .plus{transform:rotate(45deg);background:var(--red);color:#fff;border-color:var(--red)}
+.article-body{padding:4px 8% 30px 178px;animation:fadeUp .3s ease both}
+.article-body ul{margin:0;padding-left:19px}
+.article-body li{font:14px/1.85 var(--sans);padding:0 0 14px 4px}
+.article-body p{font:14px/1.85 var(--sans);margin:0}
+.article-body a,.pepites a{color:var(--red);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--red),transparent 45%);text-underline-offset:3px}
+.article-body a:hover,.pepites a:hover{text-decoration-thickness:2px}
+.pepites{padding:62px 4.2vw 78px;background:var(--paper);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;gap:35px}
+.pepites h2{font:400 32px var(--serif);margin:0}
+.pepite-list{display:grid;gap:13px}
+.pepite-list p{font:13px/1.8 var(--sans);margin:0}
+.source{padding:26px 4.2vw;display:flex;justify-content:space-between;align-items:center;gap:18px;border-top:1px solid var(--line);font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.source a{color:var(--red)}
+.footer{background:var(--ink);color:#e9e6df;padding:30px 4.2vw;display:flex;justify-content:space-between;align-items:center;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.footer span:last-child{color:#aaa99f}
+.progress{position:fixed;left:0;top:0;height:2px;width:0;background:var(--red);z-index:20}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:760px){
+.topline{padding:0 18px;font-size:8px}.nav{height:62px;padding:0 20px}.navlinks{display:none}.navright{gap:12px}.theme-toggle{padding:8px 9px;font-size:8px}
+.hero{display:flex;flex-direction:column;min-height:0}.hero-copy{padding:43px 22px 30px;min-height:390px}
+h1{font-size:clamp(55px,15vw,76px);margin:46px 0 22px;max-width:560px}.dek{font-size:14px}
+.hero-bottom{margin-top:36px;align-items:start;flex-direction:column}.meta{gap:9px 14px;font-size:8px}.scroll-cue{display:none}
+.hero-art{min-height:340px}.orbit{width:88vw}.disc{width:55%}.art-index{font-size:76px}.art-label{font-size:8px}
+.ticker{font-size:8px}.section-intro{padding:58px 22px 26px;display:block}.section-label{margin-bottom:22px}.section-intro h2{font-size:42px}.section-intro p{font-size:13px;margin-top:14px}
+.brief,.takeaways,.pepites{padding:36px 22px;display:block}.brief h2,.takeaways h2,.pepites h2{margin-bottom:18px}.brief-copy{font-size:13px}
+.articles{padding:16px 14px 58px}.articles-head{padding:0 8px 14px}.articles-head h2{font-size:30px}.articles-head span{font-size:8px}
+.article summary{grid-template-columns:36px 1fr 32px;gap:8px;padding:19px 7px}.article-kind{grid-column:2;grid-row:1;font-size:8px}.article-title{grid-column:2;grid-row:2;font-size:23px}.article-no{grid-column:1;grid-row:1/3}.plus{grid-column:3;grid-row:1/3;width:29px;height:29px}
+.article-body{padding:2px 12px 24px 51px}.article-body li{font-size:13px;line-height:1.8}
+.source{padding:22px;display:block;line-height:2}.source a{display:inline-block}
+.footer{padding:22px;display:block;line-height:2}.footer span{display:block}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="topline"><span>Une veille indépendante, chaque matin</span><span>Paris · 01.12.2026</span></div>
+<header class="nav">
+<a class="brand" href="../" aria-label="NBS — Accueil">NBS<i>®</i></a>
+<div class="navright">
+<nav class="navlinks" aria-label="Navigation principale"><a href="#edition">L’édition</a><a href="#articles">Les articles</a><a href="#pepites">Liens pépites</a></nav>
+<button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Mode sombre</button>
+</div>
+</header>
+<main id="edition">
+<section class="hero">
+<div class="hero-copy"><div><div class="eyebrow">Mercredi 2 décembre 2026 &nbsp; / &nbsp; Édition 11</div><h1>La GenZ<br><em>est sexiste</em></h1></div>
+<div class="hero-bottom"><div class="meta"><span>6 min de lecture</span><span>8 articles</span><span>Business</span><span>Tech & culture</span></div><a class="scroll-cue" href="#articles">DÉFILER POUR EXPLORER ↓</a></div></div>
+<div class="hero-art" role="img" aria-label="Composition abstraite NBS, orbites et disque sculptural"><div class="art-index">11</div><div class="art-label one">NBS Intelligence<br>Fieldnotes / 2026</div><div class="orbit"></div><div class="disc"></div><div class="cross"></div><div class="art-label two">Business · Culture<br>Technology & signals</div><div class="art-grain"></div></div>
+</section>
+<div class="ticker"><span>L’ALLEMAGNE SE FAIT RACHETER &nbsp; ✳ &nbsp; L’ALLEMAGNE SE FAIT RACHETER &nbsp; ✳ &nbsp; L’ALLEMAGNE SE FAIT RACHETER &nbsp; ✳ &nbsp;</span></div>
+<section class="brief"><div class="section-label">00 / En bref</div><div class="brief-copy"><p>Les chapitres du jour interrogent la résistance des marchés malgré le recul de certaines valeurs technologiques, puis explorent les objets connectés religieux, les communautés de Discord et le retour du mahjong. Ils relient ces usages à des stratégies de marque, à la monétisation des communautés et aux effets économiques des stéréotypes de genre. Les brèves évoquent une fusion possible entre SpaceX et Tesla, une acquisition dans la parfumerie française et les difficultés de financement d’OpenAI.</p></div></section>
+<section class="takeaways"><div class="section-label">02 / À retenir</div><div><h2>À retenir</h2><ol><li>La baisse de Nvidia ne suffit pas à entraîner le S&amp;P 500 : d’autres secteurs et les activités hors IA soutiennent les indices.</li>
+<li>Les bagues connectées montrent comment un objet physique peut différencier une application mobile et renforcer sa rétention.</li>
+<li>Discord et le mahjong révèlent des usages communautaires spécifiques que les marques peuvent approcher par des relais déjà intégrés.</li>
+<li>Les écarts de perception du leadership féminin ont des conséquences sur les recrutements et alimentent des offres commerciales ciblées.</li>
+<li>Les brèves évoquent une fusion potentielle SpaceX–Tesla, une acquisition majeure dans la parfumerie et une levée de fonds difficile pour OpenAI.</li></ol></div></section>
+<section class="section-intro" id="articles"><div class="section-label">01 / Les articles du jour</div><div><h2>La GenZ est sexiste</h2><p>8 articles · Mercredi 2 décembre 2026</p></div></section>
+<section class="articles">
+<div class="articles-head"><h2>Les articles de l’édition</h2><span>01 — 08 / Recopie</span></div>
+<details class="article"><summary><span class="article-no">01</span><span class="article-kind">Article</span><span class="article-title">Mais pourquoi la bourse ne s’effondre-t-elle pas ?</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Nvidia a perdu près de 40% depuis son sommet d’octobre</strong>, les semi-conducteurs environ un tiers… <strong>et pourtant, le S&amp;P 500 reste positif</strong> sur l’année.</li><li>Alors, que pasa ? On répétait que tout reposait sur l’IA… <strong>pourquoi la bourse tient-elle encore ?</strong></li><li><strong>1) Parce que les investisseurs achètent autre chose :</strong> Depuis janvier, Hasbro (jouets) et J.M. Smucker (confitures) gagnent chacun 35 %, Best Buy (électronique) 49 %, Target (grande distribution) 70%…</li><li><strong>2) Parce qu’Amazon et Microsoft ne vivent pas uniquement de l’IA.</strong> Même si leurs paris déçoivent, leurs commerces, logiciels et autres services continuent de rapporter.</li><li><strong>3) Car la situation est très différente de la bulle internet :</strong><ul><li>En pleine bulle Internet, 86% des 370 entreprises du secteur introduites en Bourse perdaient de l’argent…</li></ul></li><li>Et les prix des valos actuelles restent moins délirantes que pendant al bulle : À son sommet, Nvidia valait environ 30x ses bénéfices, contre plus de 200x pour Cisco en 2000.</li><li><strong>Peut-être aussi que les influenceurs sceptiques (comme nous) ont contribué à limiter les dégâts ?</strong> Leurs podcasts et newsletters touchent des millions de personnes... ce qui a pu freiner l’emballement avant la chute.</li></ul></div></details>
+<details class="article"><summary><span class="article-no">02</span><span class="article-kind">Article</span><span class="article-title">Nouvelle meta dans les app mobiles : les bagues</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>On connaissait les app mobiles autour des religions</strong> (qui décollent)… <strong>mais là</strong> la nouvelle mode c’est des bagues !</li><li>La bague <a href="https://www.elahring.com/" target="_blank" rel="noopener">Elah</a> (25M d’utilisateurs) vendue 249 $, mesure le sommeil et le rythme cardiaque… <strong>et peut vibrer pour vous inviter à prier.</strong> Avec une petite croix dessus, évidemment.</li><li><strong>La bague <a href="https://www.glorify.global/" target="_blank" rel="noopener">Glorify</a> (10M d’utilisateurs) coûte 299 $</strong> : elle vous rappelle de prier et son micro enregistre vos prières pour les retranscrire dans l’application.</li><li><strong>Et ça dépasse largement les bagues chrétiennes :</strong> <a href="https://iqibla.com/?sca_ref=11546377.43hDnWS1QL&amp;gad_source=1&amp;gad_campaignid=24005185668&amp;gbraid=0AAAABEJjpAE5U_YaD5zqVrZRz-mK54Nxz&amp;gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIpfpq7emU_ib19LgGhPH50rDi8s2rzWqbv6sR6XHoHFS4NNzIutmeQaAk4hEALw_wcB" target="_blank" rel="noopener">iQibla</a> propose une bague musulmane. HebWatch affiche les fêtes juives et les rappels de prière sur Garmin. <a href="https://www.ghirelli.it/" target="_blank" rel="noopener">Ghirelli</a> et Hallow intègrent une puce NFC dans un chapelet… la croix Eternize vibre pour rappeler de prier.</li><li><strong>On en parle surtout car ces bagues annoncent la suite pour les apps mobiles :</strong> Lorsque tout le monde peut vibe coder une app où se trouve la valeur ? Par contre vendre derrière un outil physique ... là d’un coup se crée une vraie barrière à l’entrée. Ça assure aussi la rétention sur l'app (si nos datas y sont stockées). La même chose pourrait fonctionner pour pas mal d’apps…</li></ul></div></details>
+<details class="article"><summary><span class="article-no">03</span><span class="article-kind">Article</span><span class="article-title">Discord attire les hommes</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>On parle beaucoup de TikTok pour toucher les jeunes.</strong> Mais une partie de leur vie sociale se passe sur Discord…</li><li><strong>Aux États-Unis, Discord attire les hommes dès l’adolescence :</strong> 48M de visiteurs uniques masculins en septembre, contre 33,1 millions de femmes. Et 19 % des garçons de 11 à 17 ans l’utilisent chaque jour (vs 24 % chez les 14–17 ans).</li><li>2 raisons possibles à ça :</li><li><strong>1) Les jeux vidéos :</strong> 91 % des hommes de la Gen Z jouent au moins une heure par semaine, contre 73 % des femmes.</li><li><strong>2) La solitude :</strong> 25 % des jeunes hommes disent avoir beaucoup ressenti la solitude la veille, contre 18 % des jeunes femmes. Ils chercheraient donc peut-être des solutions digitales pour connecter avec d’autres humains.</li><li><strong>J’en parle surtout car toucher cette audience demande une autre stratégie aux marques :</strong> travailler avec des membres qui connaissent les communautés et y sont écoutés, comme les ambassadeurs étudiants dans les écoles. La chaîne de restauration <strong>Jack in the Box</strong> a sponsorisé plusieurs serveurs, dont une <a href="https://digiday.com/media/brands-turn-to-discord-servers-as-a-means-to-reach-niche-influencer-channels-in-their-own-communities/" target="_blank" rel="noopener">communauté Fortnite de <strong>114 000 membres</strong></a>.</li></ul></div></details>
+<details class="article"><summary><span class="article-no">04</span><span class="article-kind">Article</span><span class="article-title">La Silicon Valley accro à un jeu chinois</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Vous savez à quoi jouent les techies de San Francisco ? Au mahjong.</strong> Ce jeu chinois du XIXe siècle <a href="https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/" target="_blank" rel="noopener">remplit les musées, les restos et même la rue</a>.</li><li><strong>Ça explose :</strong> aux États-Unis, les recherches Google ont pris <a href="https://www.modernretail.co/operations/our-biggest-challenge-has-been-keeping-them-in-stock-mahjong-sets-are-big-business-for-brands/" target="_blank" rel="noopener">+70 % en un an</a> et la marque Oh My Mahjong est passée de <strong>1 M$ à 40 M$</strong> de ventes en deux ans.</li><li><strong>Et qui remporte la baraka ?</strong> À Taixing, en Chine, <a href="https://www.sixthtone.com/news/1018856" target="_blank" rel="noopener">près de 30 usines</a> de mahjong ont ouvert en un an. Un set qui coûte <a href="https://www.opb.org/article/2026/10/24/u-s-mahjong-craze-gives-boost-to-chinese-traditional-game-makers/" target="_blank" rel="noopener">environ 30 $</a> à produire se revend 300 à 400 $ aux États-Unis.</li><li><strong>On en parle surtout car derrière c’est le soft power chinois qui gagne du terrain</strong>. <a href="https://fortune.com/2025/09/07/what-is-grannycore-gen-z-nostalgia-mahjong-baking-needlework-knitting/" target="_blank" rel="noopener">Le mahjong surfe sur le grannycore</a>, la mode des loisirs de grands-parents, il brille dans des films (Crazy Rich Asians) et Julia Roberts y serait accro. Washington <a href="https://restofworld.org/2026/us-immigration-rules-ai-talent-china/" target="_blank" rel="noopener">bloque les ingénieurs</a> et <a href="https://restofworld.org/2026/china-robot-ban-silicon-valley/" target="_blank" rel="noopener">robots chinois</a> mais pas ses tuiles</li><li><strong>Deux paris pour la suite :</strong><ul><li><strong>1) Le mahjong va devenir le golf de la tech.</strong> Une partie en 15 min, pas d'argent en jeu, plaisir tactile, 4 personnes face à face. Parfait pour réseauter sans écran.</li><li><strong>2) En France, tout est encore à faire.</strong> La fédération de Mahjong ne revendique que 1 000 licenciés mais ça grimpe et il y a <a href="https://gusandco.net/2025/09/16/mahjong-retour-tendance-phenomene-2025/" target="_blank" rel="noopener">un vrai intérêt chez la Gen Z</a>. Si j'étais un éditeur de jeux, je foncerais.</li></ul></li></ul></div></details>
+<details class="article"><summary><span class="article-no">05</span><span class="article-kind">Article</span><span class="article-title">La GenZ est sexiste</span><span class="plus">+</span></summary><div class="article-body"><ul><li><strong>Finito, le cliché selon lequel la gen Z serait plus féministe que les boomers</strong>. Selon <a href="https://www.reykjavikglobal.com/reykjavikindex" target="_blank" rel="noopener">l’Index de Reykjavík</a>, qui mesure la perception du leadership féminin et masculin, en France, les 18-34 ans atteignent un score de 63/100, contre 77/100 chez les 55-65 ans.</li><li><strong>Autrement dit : les jeunes Français sont moins convaincus que les femmes sont aussi aptes à diriger que les hommes.</strong> C’est le plus gros écart dans les pays du G7 !</li><li><strong>Ces stéréotypes coûtent cher</strong> : ils peuvent biaiser les recrutements et promotions. La sous-exploitation des talents féminins coûterait <a href="https://www.strategie-plan.gouv.fr/publications/cout-economique-discriminations" target="_blank" rel="noopener">150 Md€ à la France</a>.</li><li>Et cette polarisation nourrit carrément <strong>deux business opposés :</strong><ul><li>1) <strong>Rassurer les femmes</strong> via des réseaux 100% féminins comme <a href="https://allbrighteverywoman.com/" target="_blank" rel="noopener">AllBright</a>, <a href="https://www.lespremieres.com/le-reseau" target="_blank" rel="noopener">Les Premières</a>, ou encore <a href="https://chief.com/" target="_blank" rel="noopener">Chief</a> qui facture jusqu’à 17 000 $/an pour du networking et coaching. L’ESSEC propose même des <a href="https://www.essec.edu/fr/programme/executive-certificate-women-board-ready/" target="_blank" rel="noopener">formations à 15 000 €</a>.</li><li>2) <strong>Crisper encore plus les hommes en capitalisant sur leur peur du déclassement.</strong> Exemple : <a href="https://app.wakeupwarrior.com/welcome" target="_blank" rel="noopener">Wake up Warrior</a> cible les patrons qui ont peur de “perdre leur tranchant” avec des programmes de coaching jusqu’à 100 000 $/an.</li></ul></li></ul></div></details>
+<details class="article signal"><summary><span class="article-no">06</span><span class="article-kind">Signal</span><span class="article-title">Les Pinault aident les milliardaires à s’offrir la culture</span><span class="plus">+</span></summary><div class="article-body"><p>🎬 <strong>Les Pinault aident les milliardaires à s’offrir la culture.</strong> Leur holding Artémis contrôle depuis 2023 CAA, l’agence qui représente des acteurs, réalisateurs et sportifs. Elle lance désormais un <a href="https://alpha-maven.com/story/private-equity/kin-in-the-game-how-the-rise-of-family-office-investors-is-reshaping-media-entertainment-and-sports-variety" target="_blank" rel="noopener">service pour accompagner les grandes fortunes</a> dans leurs investissements dans le cinéma, les médias et le sport.</p></div></details>
+<details class="article signal"><summary><span class="article-no">07</span><span class="article-kind">Signal</span><span class="article-title">Les parfums français valent des milliards</span><span class="plus">+</span></summary><div class="article-body"><p>🌸 <strong>Les parfums français valent des milliards.</strong> Puig, propriétaire de Rabanne et Jean Paul Gaultier, prévoit de payer <a href="https://uploads.puig.com/uploads/Puig_Artessence_Announcement_a66a2953d1.pdf" target="_blank" rel="noopener">1,2 Md€ pour 75 % d’Artessence</a>, maison mère de Parfums de Marly et Initio. Le groupe vise 420–440 M$ de CA et environ 43 % de marge d’EBITDA sur l’exercice clos en mars 2027. De quoi attirer les acheteurs : la parfumerie de niche progresserait deux fois plus vite que le marché, tandis que l’Asie-Pacifique représente encore moins de 10 % des ventes d’Artessence.</p></div></details>
+<details class="article signal"><summary><span class="article-no">08</span><span class="article-kind">Signal</span><span class="article-title">OpenAI aurait du mal à boucler sa levée de 20 Md$</span><span class="plus">+</span></summary><div class="article-body"><p>💸 <strong>OpenAI <a href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1&amp;_bhlid=4bdfa090b9cc24da21f92e42f58053ebb314d441" target="_blank" rel="noopener">aurait du mal à boucler sa levée de 20 Md$</a>.</strong> Le créateur de ChatGPT aurait abaissé sa valorisation visée de 1 400 à 1 250 Md$, après avoir déjà réduit le montant recherché. Les investisseurs s’inquiéteraient du prix demandé et de ses besoins de financement. Pour les convaincre, l’entreprise projette 105 Md$ de revenus en 2027, contre 35 Md$ en 2026.</p></div></details>
+</section>
+<section class="pepites" id="pepites">
+<div class="section-label">03 / Liens pépites</div>
+<div><h2>Liens pépites du jour</h2><div class="pepite-list">
+<p>🎤 L’énorme business des <a href="https://youtu.be/hfcUIjBye0o?si=lolujOO3EXxyRVDD" target="_blank" rel="noopener">communautés Facebook</a>.</p>
+<p>🧠 Pourquoi les tech bros <a href="https://www.nationalreview.com/news/why-tech-bros-love-napoleon" target="_blank" rel="noopener">adorent Napoléon</a> ?</p>
+<p>😁 lol : “le nucléaire est <a href="https://x.com/L_ThinkTank/status/2127759369735680475?a=Wwtwe4sCmjOCO-yCKm0&amp;s=20" target="_blank" rel="noopener">une énergie du passé</a>”.</p>
+<p>📊 La France est le 2ème pays <a href="https://x.com/mikiane/status/2127516385483845938?a=zktTE_rHHUKMx9U5Wc8&amp;s=20" target="_blank" rel="noopener">où l’IA est le plus utilisée</a>.</p>
+<p>🤫 Bernard Arnault appelle Rodolphe Saadé pour <a href="https://x.com/lalettre_fr/status/2127755805353005181?a=Lp9WoshtR9bP7Atoe1s&amp;s=20" target="_blank" rel="noopener">nettoyer les tweets de RMC sur sa famille</a>.</p>
+<p>🚀 Les deux entreprises qui ont atteint 100M$ de revenus récurrents annuels le plus rapidement de tous les temps <a href="https://x.com/SebJohnsonUK/status/2127778747462127895?a=YLPdPLPPr-hqlqrCfIc&amp;s=20" target="_blank" rel="noopener">sont européennes</a>.</p>
+</div></div>
+</section>
+<div class="source"><span>Édition source · Luc Allain, The Next Big Sh*t</span><a href="https://www.the-nbs.fr/p/les-etrangers-rachetent-l-allemagne-1" target="_blank" rel="noopener">La GenZ est sexiste ↗</a></div>
+</main>
+<footer class="footer"><span>NBS® — Lecture du matin</span><span>Une lecture claire du monde qui change.</span><span>02 / 12 / 2026</span></footer>
+<script>
+const root=document.documentElement;
+const toggle=document.getElementById('themeToggle');
+function applyTheme(theme){root.dataset.theme=theme;const dark=theme==='dark';toggle.textContent=dark?'Mode clair':'Mode sombre';toggle.setAttribute('aria-pressed',String(dark));document.querySelector('meta[name="theme-color"]').content=dark?'#171916':'#e9e6df'}
+applyTheme(root.dataset.theme||'light');
+toggle.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';applyTheme(next);try{localStorage.setItem('nbs-theme',next)}catch(e){}});
+const progress=document.getElementById('progress');
+function updateProgress(){const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%'}
+window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+</script>
+</body>
+</html>
